@@ -1,2 +1,5 @@
 # tencent-docs-stable
-Stable write path for Tencent Docs when the MCP connector fails: token self-check, JSON-RPC fallback, 16KB chunking
+
+Recover Tencent Docs writes through the supported connector. Diagnose authorization, validation, timeouts or partial writes, verify existing document structure, and resume only confirmed missing changes within the approved scope.
+
+See [SKILL.md](SKILL.md) for the supported recovery workflow.
